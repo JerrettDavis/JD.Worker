@@ -15,7 +15,7 @@
     <PackageVersion Include="Microsoft.Extensions.DependencyInjection" Version="11.0.1" />
     
     <!-- Configuration -->
-    <PackageVersion Include="YamlDotNet" Version="18.1.1" />
+    <PackageVersion Include="YamlDotNet" Version="18.1.2" />
     
     <!-- Security: transitive version pins to address known vulnerabilities -->
     <!-- MessagePack: fixes GHSA-hv8m-jj95-wg3x, GHSA-qhrr-8q5h-9q3h (patched in 2.5.307) -->
@@ -42,7 +42,7 @@
 
     <!-- Design Patterns (JD Libraries) -->
     <PackageVersion Include="PatternKit" Version="1.0.0" />
-    <PackageVersion Include="PatternKit.Core" Version="0.147.43" />
+    <PackageVersion Include="PatternKit.Core" Version="0.147.44" />
 
     <!-- Orchestrator -->
     <PackageVersion Include="Microsoft.AspNetCore.OpenApi" Version="10.0.16" />
@@ -58,8 +58,8 @@
     <PackageVersion Include="Microsoft.SourceLink.GitHub" Version="11.0.101" />
     
     <!-- Testing -->
-    <PackageVersion Include="TinyBDD" Version="0.19.52" />
-    <PackageVersion Include="TinyBDD.Xunit" Version="0.19.52" />
+    <PackageVersion Include="TinyBDD" Version="0.19.56" />
+    <PackageVersion Include="TinyBDD.Xunit" Version="0.19.56" />
     <PackageVersion Include="TinyBDD.Extensions.DependencyInjection" Version="0.18.0" />
     <PackageVersion Include="TinyBDD.Extensions.Hosting" Version="0.18.0" />
     <PackageVersion Include="xunit" Version="2.9.3" />
